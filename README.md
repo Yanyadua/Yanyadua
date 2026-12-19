@@ -18,4 +18,3 @@ Track Codex tasks and jump back to the right chat from your Mac menu bar, even w
 | --- | --- |
 | **[autodl-codex](https://github.com/Yanyadua/autodl-codex)** | 在 AutoDL 上排查 SSH 连接，找回中断的 Codex CLI 会话。<br>Diagnose SSH issues and resume Codex sessions on GPU servers. |
 | **[cangjie](https://github.com/Yanyadua/cangjie)** | 把文章变成可编辑的知识图谱，手动校正后再合并。<br>Review and edit the connections between ideas before adding them to a knowledge graph. |
-| **[codex-startup-screen](https://github.com/Yanyadua/codex-startup-screen)** | 为 Codex 改编的交互式开场动画。试试按下空格键。<br>An interactive intro adapted for Codex. [在线体验 · Play demo ↗](https://yanyadua.github.io/codex-startup-screen/?quiet=1) |
