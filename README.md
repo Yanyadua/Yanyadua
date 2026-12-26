@@ -1,6 +1,23 @@
 ![Yanyadua · macOS, Codex and GPU tools](assets/coast.svg)
 
-我在做 **[Islet](https://github.com/Yanyadua/Islet)**，让 Mac 菜单栏告诉我哪个 Codex 任务在等回复。也用 Codex 修复开源项目中的问题。<br>I build tools for macOS and remote GPUs. I also work on AI agents and search.
+我做 AI 编程工具，也给推理框架和检索库贡献代码。<br>I build tools for coding with AI and contribute to open source projects in inference and search.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/Yanyadua/Islet"><img src="assets/islet.svg" width="26" height="26" align="absmiddle" alt=""> <strong>Islet</strong></a> · macOS</p>
+<p><strong>哪个任务在等我？</strong><br>在 Mac 菜单栏看 Codex 进度和待审批请求，点一下回到对应对话。</p>
+<p>Spot pending approvals in the menu bar and jump back to the right Codex chat.</p>
+<p><a href="https://github.com/Yanyadua/Islet/releases/tag/v4.0.0-beta.1"><strong>下载 Beta</strong></a> · <a href="https://github.com/Yanyadua/Islet#从源码运行">从源码运行</a> · <a href="https://github.com/Yanyadua/Islet/blob/main/README.en.md">English</a> · <a href="https://github.com/Yanyadua/Islet/issues">反馈</a></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/Yanyadua/waitscope"><img src="assets/waitscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong>Waitscope</strong></a> · Web / CLI</p>
+<p><strong>这轮时间花在哪？</strong><br>在本机展开 Codex 或 Claude Code 的调用时间轴，试试把一次调用缩短一半。</p>
+<p>Explore overlapping tool calls offline. Would you optimize the 64s call or the 16s one?</p>
+<p><a href="https://yanyadua.github.io/waitscope/?lang=zh"><strong>在线试用</strong></a> · <a href="https://github.com/Yanyadua/waitscope/releases/latest/download/waitscope.html">离线版</a> · <a href="https://yanyadua.github.io/waitscope/?lang=en">Demo</a> · <a href="https://github.com/Yanyadua/waitscope/issues">反馈</a></p>
+</td>
+</tr>
+</table>
 
 ## 开源贡献 · Open source
 
@@ -18,9 +35,7 @@
 
 [查看全部已合并的 PR · All merged PRs](https://github.com/search?q=author%3AYanyadua+is%3Apr+is%3Amerged&type=pullrequests)
 
-## 我的工具 · Projects
-
-**[Islet](https://github.com/Yanyadua/Islet)**　Codex in the Mac menu bar<br>悬停看进度，滚动切换任务，点一下回到对应对话。听网易云音乐时，也能在这里看同步歌词。<br>[下载 Beta](https://github.com/Yanyadua/Islet/releases/tag/v4.0.0-beta.1) · [从源码运行](https://github.com/Yanyadua/Islet#从源码运行) · [English guide](https://github.com/Yanyadua/Islet/blob/main/README.en.md) · [反馈问题](https://github.com/Yanyadua/Islet/issues)
+## 其他工具 · More tools
 
 **[autodl-codex](https://github.com/Yanyadua/autodl-codex)**　Recover remote Codex sessions<br>在 AutoDL 上排查 SSH 和代理连接问题，找回断线前的 Codex CLI 会话。
 
