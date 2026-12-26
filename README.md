@@ -12,9 +12,9 @@
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/Yanyadua/waitscope"><img src="assets/waitscope.svg" width="26" height="26" align="absmiddle" alt=""> <strong>Waitscope</strong></a> · Web / CLI</p>
-<p><strong>这轮时间花在哪？</strong><br>在本机展开 Codex 或 Claude Code 的调用时间轴，试试把一次调用缩短一半。</p>
-<p>Explore overlapping tool calls offline. Would you optimize the 64s call or the 16s one?</p>
-<p><a href="https://yanyadua.github.io/waitscope/?lang=zh"><strong>在线试用</strong></a> · <a href="https://github.com/Yanyadua/waitscope/releases/latest/download/waitscope.html">离线版</a> · <a href="https://yanyadua.github.io/waitscope/?lang=en">Demo</a> · <a href="https://github.com/Yanyadua/waitscope/issues">反馈</a></p>
+<p><strong>这轮时间花在哪？</strong><br>在本机查看 Codex 和 Claude Code 的调用时间轴。<a href="https://yanyadua.github.io/waitscope/try/zh/">64 秒和 16 秒，先优化哪条？</a></p>
+<p>Explore overlapping tool calls offline. <a href="https://yanyadua.github.io/waitscope/try/">Would you halve the 64s call or the 16s call?</a></p>
+<p><a href="https://yanyadua.github.io/waitscope/?lang=zh"><strong>在线试用</strong></a> · <a href="https://yanyadua.github.io/waitscope/compare/?lang=zh">对比两轮</a> · <a href="https://github.com/Yanyadua/waitscope/releases/latest/download/waitscope.html">离线版</a> · <a href="https://yanyadua.github.io/waitscope/?lang=en">Demo</a></p>
 </td>
 </tr>
 </table>
